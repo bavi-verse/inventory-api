@@ -9,3 +9,5 @@ def health():
 @app.get("/hello/{name}")
 def hello(name: str):
     return {"message": f"Hello, {name}!"}
+
+    # Day 4 - Git dev branch practice
